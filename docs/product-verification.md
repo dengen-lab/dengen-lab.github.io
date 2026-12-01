@@ -1,0 +1,155 @@
+# 商品検証の記録
+
+Amazon.co.jp の商品ページをアプリ内ブラウザで開き、`#productTitle`・価格・在庫（カートに入れるボタンの有無と `#availability`）・販売元を読んで確認した結果。
+記事の `affiliate.amazon` には「確認済み」の ASIN だけを書く。価格は記事では「¥xx,xxx前後」に丸める。
+
+確認日: 2026-11-30（ブラックフライデー期間中のセール価格を含む。次回の価格確認で大きく変わる可能性が高い）
+
+| 商品名 | 結果 | ASIN | 価格（確認時） | 記事の表記 | 販売元 / 根拠 |
+|---|---|---|---|---|---|
+| Jackery ポータブル電源 240 New | 確認済み | B0CZ7145K1 | ¥29,520 | ¥29,500前後 | 出荷元/販売元 Jackery Japan。タイトル「Jackery (ジャクリ) ポータブル電源 240 New 256Wh …」 |
+| Jackery ポータブル電源 500 New | 確認済み | B0FBRK8GSP | ¥52,350 | ¥52,000前後 | Amazon。在庫あり。タイトル「… 500 New 512Wh リン酸鉄 …」 |
+| Jackery ポータブル電源 1000 New V3 | 確認済み | B0H6FNJFJJ | ¥76,860 | ¥77,000前後 | Amazon。在庫あり。タイトル「… 1000 New V3 1024Wh 1500W …」 |
+| Jackery ポータブル電源 2000 New V2 | 確認済み | B0DBHS1S3V | ¥109,890 | ¥110,000前後 | Amazon。在庫あり。タイトル「… 2000 New V2 2048Wh …」 |
+| EcoFlow DELTA 3 Plus | 確認済み | B0DB5WRJWN | ¥83,125 | ¥83,000前後 | 出荷元/販売元 EcoFlow Direct-JP。在庫あり |
+| Anker Solix C1000 Gen 2 | 確認済み | B0FK9YH385 | ¥68,990 | ¥69,000前後 | Amazon。在庫あり。タイトル「Anker … 1024Wh Solix C1000 Gen 2 高出力AC 1550W …」（ダークグレー） |
+| BLUETTI AORA 100 V2 | 確認済み | B0HDPVSTF8 | ¥62,910 | ¥63,000前後 | 出荷元/販売元 BLUETTI。カートボタンあり |
+| Anker Solix C1000（初代・1056Wh） | 不採用 | （B0CTY9ZJYB） | ¥82,800 | — | 第三者出品・残り1点。公式ストアも一部色で在庫切れのため記事に載せない |
+| BLUETTI AC180 | 不採用 | — | — | — | Amazon.co.jp で本体の出品を確認できず（関連アクセサリーのみ）。後継の AORA 100 V2 を採用 |
+| Jackery ポータブル電源 1000 New V2（B0D3HJM175） | 不採用 | — | ¥65,890 | — | Amazon には「1000 New V2 1024Wh」として出品されているが、Jackery 公式サイト・プレスリリースでは V2 は「来春発売予定のエントリーモデル」とされ、公式の仕様ページを確認できないため |
+
+## スペックの出どころ（2026-11-30 確認）
+
+| 製品 | 容量 | 定格出力 | サイクル寿命 | 重量 | 出どころ |
+|---|---|---|---|---|---|
+| Jackery 240 New | 256Wh | 300W | 約4,000回で70% | 約3.6kg | jackery.jp 製品ページ・取扱説明書 |
+| Jackery 500 New | 512Wh | 500W | 6,000回で70% | 約5.7kg | jackery.jp 製品ページ |
+| Jackery 1000 New V3 | 1,024Wh | 1,500W（瞬間最大3,000W） | 約6,000回で70% | 約10.6kg | jackery.jp 製品ページ・PR TIMES（2026-07-24 発売） |
+| Jackery 2000 New V2 | 2,048Wh | 2,200W（瞬間最大4,400W） | 約4,000回で70% | 公式の数値を確認できず（記事に書かない） | jackery.jp 製品ページ |
+| EcoFlow DELTA 3 Plus | 1,024Wh | 1,500W（X-Boost 2,000W） | 4,000回で80%以上 | 約12.5kg | jp.ecoflow.com 製品ページ |
+| Anker Solix C1000 Gen 2 | 1,024Wh | 1,550W（日本仕様） | 4,000回で80% | 約11.3kg | ankerjapan.com 製品ページ（a1763） |
+| BLUETTI AORA 100 V2 | 1,024Wh | 1,800W（電力リフト2,700W） | 公式サイトの説明文は3,000回、BLUETTI出品のAmazon比較表は4,000回以上（表記が食い違うため記事では両方で試算） | 約11.5kg | bluetti.jp・BLUETTI出品のAmazon商品ページ |
+
+## 追加確認（2026-12-01、2000Wh以上比較・UPS比較・リン酸鉄と三元系の記事用）
+
+確認日: 2026-12-01（ブラックフライデー期間中のセール価格を含む）。カテゴリ（パンくず）はいずれも「DIY・工具・ガーデン › 電動工具・エア工具 › ポータブル電源・蓄電池」。
+
+| 商品名 | 結果 | ASIN | 価格（確認時） | 記事の表記 | 販売元 / 根拠 |
+|---|---|---|---|---|---|
+| Anker Solix C2000 Gen 2 | 確認済み | B0FR4LJ6ZH | ¥124,900 | ¥125,000前後 | 販売元 AnkerDirect。カートボタンあり。タイトル「Anker ポータブル電源 大容量 2048Wh Solix C2000 Gen 2 …」、登録情報の型番 A1783（オフホワイト） |
+| EcoFlow DELTA 3 Max Plus | 確認済み | B0HCYCCWGN | ¥155,800 | ¥156,000前後 | 出荷元/販売元 EcoFlow Direct-JP。通常2〜3日以内に発送、カートボタンあり。タイトル「EcoFlow ポータブル電源 DELTA 3 Max Plus 2048Wh …」 |
+| EcoFlow DELTA 3 Max | 確認済み | B0FPCD866Z | ¥109,800 | ¥110,000前後 | 出荷元/販売元 EcoFlow Direct-JP。カートボタンあり。タイトル「EcoFlow ポータブル電源 DELTA 3 Max 2048Wh …」 |
+| EcoFlow DELTA Pro 3 | 確認済み | B0H2YG5V1L | ¥348,227 | ¥348,000前後 | 出荷元/販売元 EcoFlow Direct-JP。通常2〜3日以内に発送、カートボタンあり。タイトル「EcoFlow DELTA Pro3 ポータブル電源 4,096Wh …」、型番 DELTA Pro 3 |
+| Jackery ポータブル電源 2000 New V2（再確認） | 確認済み | B0DBHS1S3V | ¥109,890 | ¥110,000前後 | 販売元 Jackery Japan。在庫あり。登録情報の型番 JE-2000F（公式仕様の型番と一致） |
+| Jackery 1000 New V3 / 500 New、EcoFlow DELTA 3 Plus、Anker Solix C1000 Gen 2、BLUETTI AORA 100 V2（再確認） | 確認済み | B0H6FNJFJJ / B0FBRK8GSP / B0DB5WRJWN / B0FK9YH385 / B0HDPVSTF8 | 11/30と同額 | 11/30と同じ | 販売元はそれぞれ Jackery Japan / Jackery Japan / EcoFlow Direct-JP / AnkerDirect / BLUETTI。いずれもカートボタンあり |
+| Jackery 3000 New（B0DWSL6GJ4） | 不採用 | — | ¥172,704 | — | Amazonのタイトルは「3000 New」、公式サイトの現行品は「3000 New V2（JE-3000C）」で、同一品か確認できず。公式ページで重量も確認できなかった |
+| BLUETTI AORA 200 V2（旧 Elite 200 V2） | 不採用 | — | — | — | 公式ページで容量表記が 2,073.6Wh と 2,080Wh に分かれ、重量・サイクル・切替時間を公式で確認できなかった |
+
+### スペックの出どころ（2026-12-01 確認）
+
+| 製品 | 容量 | 定格出力 | サイクル寿命 | 重量 | 停電時の切替 | AC充電 | 出どころ |
+|---|---|---|---|---|---|---|---|
+| Jackery 2000 New V2（JE-2000F） | 2,048Wh | 2,200W（瞬間最大4,400W） | 4,000回で70% | 18.6kg（製品仕様欄。11/30時点の「確認できず」を更新） | 10ms未満（UPS運転中は最大1,500W） | 2時間（緊急モード1.8時間） | jackery.jp/products/explorer-2000-new |
+| Jackery 1000 New V3 | 1,024Wh | 1,500W | 約6,000回で70% | 約10.6kg | 0.01秒以内（UPS運転中は最大1,500W、FAQ） | 73分（緊急50分） | jackery.jp 製品ページ・FAQ |
+| Anker Solix C2000 Gen 2（A1783） | 2,048Wh | 2,000W（瞬間最大3,300W） | 4,000回以上で80% | 約18.9kg | 10ミリ秒 | 約99分 | ankerjapan.com/pages/solix-c2000-gen2（比較表でAC200Vは「-」、拡張バッテリーで最大5,120Wh） |
+| Anker Solix C1000 Gen 2 | 1,024Wh | 1,550W | 4,000回以上で80% | 約11.3kg | 10ミリ秒 | 約54分 | ankerjapan.com/products/a1763 |
+| EcoFlow DELTA 3 Max Plus | 2,048Wh | 3,000W（X-Boost 3,800W） | 公式で確認できず | 約22.1kg | 10ms（販売ページは「UPS機能ではない」と注記） | 約98分（販売ページ）／約108分（シリーズページ） | jp.ecoflow.com 販売ページ・ecoflow.com/jp シリーズページ（最大10,240Wh拡張） |
+| EcoFlow DELTA 3 Max | 2,048Wh | 2,200W（X-Boost 2,700W） | 公式で確認できず | 約20.3kg | 10ms未満 | 確認できず | ecoflow.com/jp シリーズページ（容量拡張不可） |
+| EcoFlow DELTA Pro 3 | 4,096Wh | 3,600W（X-Boost 5,100W）、100V/200V | 4,000回で80% | 約51.5kg | 10ms UPS | 最短1.5時間 | ecoflow.com/jp 製品ページ（拡張8/12kWh） |
+| EcoFlow DELTA 3 Plus | 1,024Wh | 1,500W | 4,000回で80%以上 | 約12.5kg | 10ms未満 | 最短56分 | jp.ecoflow.com 販売ページ |
+| BLUETTI AORA 100 V2 | 1,024Wh | 1,800W | サポートFAQは4,000回以上 | サポートFAQは11.3kg（11/30表の11.5kgと食い違い） | 1/100秒 | 約70分（45分で80%） | support.bluettipower.com/ja-jp/products/aora100v2 |
+
+## 2026-12-01 追記（ソーラーパネル2本・電気毛布・車中泊の4記事）
+
+対象記事: solar-panel-osusume-hatsudenryou / solar-panel-denkidai-motowotoreru / denki-moufu-portable-power-nanjikan / shachuhaku-portable-power-erabikata
+
+**Amazon.co.jp の確認は未実施。** アプリ内ブラウザで amazon.co.jp を開く操作が許可されず（ナビゲーションが拒否された）、ASIN・価格・在庫・販売元・カテゴリ（パンくず）を確認できなかった。対応は次のとおり。
+- ソーラーパネル6製品は ASIN 未確認のため `"search"`、価格は空欄。
+- ポータブル電源5機種は、2026-11-30 の表で確認済みの ASIN を再利用し、価格も 11-30 時点の値（セール中）のまま記事に載せた（priceCheckedOn: "2026年11月30日"）。**価格・在庫の再確認が必要。**
+
+| 商品名 | 結果 | ASIN | 価格（確認時） | 記事の表記 | 販売元 / 根拠 |
+|---|---|---|---|---|---|
+| Jackery SolarSaga 100W（JS-100F） | search（Amazon未確認） | — | 公式ストア ¥34,800（参考） | 空欄 | jackery.jp/products/jackery-solarsaga-100 |
+| Jackery SolarSaga 200W（JS-200E） | search（Amazon未確認） | — | 公式ストア ¥86,600（参考） | 空欄 | jackery.jp/products/jackery-solarsaga-200-js200a |
+| EcoFlow 220W軽量両面ソーラーパネル | search（Amazon未確認） | — | 公式ストア ¥49,550（セール）／通常 ¥87,000（参考） | 空欄 | jp.ecoflow.com/products/ecoflow-220w-solar-panel-light |
+| EcoFlow 160W軽量両面ソーラーパネル | search（Amazon未確認） | — | — | 空欄 | jp.ecoflow.com/products/ecoflow-160w-solar-panel-new |
+| Anker Solix PS100 Compact | search（Amazon未確認） | — | — | 空欄 | ankerjapan.com/products/a2435 |
+| Anker Solix PS200 | search（Amazon未確認） | — | — | 空欄 | ankerjapan.com/products/a2436 |
+| Jackery 240 New / 500 New / 1000 New V3、Anker Solix C1000 Gen 2、EcoFlow DELTA 3 Plus | ASIN再利用（11-30 確認済み）。価格・在庫は未再確認 | 11-30 の表のとおり | 11-30 の表のとおり | 11-30 の表のとおり | 11-30 の表のとおり |
+
+### スペックの出どころ（2026-12-01 確認・各メーカー公式）
+
+ソーラーパネル
+
+| 製品 | 出力 | 開放電圧・電流 | 重量 | 端子・付属 | 保証 | 出どころ |
+|---|---|---|---|---|---|---|
+| Jackery SolarSaga 100W（JS-100F） | 100W | Voc 24.8V／Isc 5.4A | 約3.6kg | DC出力 8mm（18V/5.5A）＋USB。Jackery全シリーズ対応と案内。出力端子は防水ではない | 公式サイト購入で3年＋2年 | jackery.jp 製品ページ（JSON-LD・FAQ） |
+| Jackery SolarSaga 200W（JS-200E） | 200W | Voc 22V／Isc 12.5A | 6.5kg±0.3kg | ケーブルコネクタにUSB-C/A。旧240・400では使用を推奨しない（FAQ） | 200Wページでは条件未確認（記事に書かない） | jackery.jp 製品ページ |
+| EcoFlow 220W軽量両面 | STC 220W／BNPI 243W | Voc 21.4V／Isc 12.2A（STC） | 約5.1kg | XT60iケーブル一体。直列2枚まで（別売ケーブル）、並列は非推奨 | 5年 | jp.ecoflow.com 製品仕様 |
+| EcoFlow 160W軽量両面 | STC 160W／BNPI 177W | Voc 21.4V／Isc 9.2A（STC） | 約3.8kg | XT60iケーブル一体。直列2枚まで | 5年 | jp.ecoflow.com 製品仕様 |
+| Anker Solix PS100 Compact | 100W | 定格16.8V／5.95A | 約3.5kg | MC4。MC4→XT-60、XT-60→DC7909を同梱。USB出力なし | 18か月＋6か月（会員登録） | ankerjapan.com 製品仕様 |
+| Anker Solix PS200 | 200W | 定格48V／4.16A（開放電圧は未確認） | 約8.1kg | MC4。MC4→XT-60ケーブル同梱 | 18か月＋6か月（会員登録） | ankerjapan.com 製品仕様 |
+
+ポータブル電源の充電手段
+
+| 製品 | シガーソケット充電 | ソーラー入力 | AC充電 | 温度 | 出どころ |
+|---|---|---|---|---|---|
+| Jackery 240 New | 5時間（ケーブル別売・FAQ） | 100W×1枚で3.3時間（最大入力Wは未確認） | 1.9時間／緊急1時間 | 未確認 | jackery.jp。保証は公式ストア（公式Amazon店等）購入が条件 |
+| Jackery 500 New | 6時間 | 最大200W（3.4時間）、100Wで6.8時間 | 70分 | 充放電 -20〜45℃。省エネモード時はAC25W以下等で自動オフ | jackery.jp |
+| Jackery 1000 New V3 | 11〜16V・最大8A、約12時間 | DC入力16〜60V・12A、2ポート合計21A、最大400W（200Wで7.5時間、400Wで3.8時間） | 73分／緊急50分 | 充電・放電 -10〜45℃ | jackery.jp 技術仕様（JE-1000G）。シガー出力12V・最大10A |
+| Anker Solix C1000 Gen 2 | 120W、最短約12時間（XT-60i、ケーブル付属） | 最大600W（400W×2枚で最短1.8時間。接続枚数 100W×2／200W×3／400W×2） | 通常モード約60分 | 給電 -20〜40℃／充電 0〜40℃ | ankerjapan.com/products/a1763 |
+| EcoFlow DELTA 3 Plus | 車載充電ケーブル同梱。入力値・時間は確認できず（シリーズページの1.3時間は Alternator Charger 使用時） | XT60×2（各11〜60V・15A・500W）、合計1,000W。160W×1で約8時間、220W×1で約5.8時間。他社製パネルは非推奨（FAQ） | 最短56分 | 未確認 | jp.ecoflow.com 販売ページ・FAQ |
+| BLUETTI AORA 100 V2 | 公式ページが表示できず確認できなかったため、今回の記事には載せていない | — | — | — | bluetti.jp（本文が描画されず） |
+
+その他の出どころ
+- 電気毛布：パナソニック DB-U13T（定格54W、強 約1.0円/h・「3」約0.6円/h）、DB-RM4M（定格75W、強 約1.7円/h・「3」約1.0円/h）。室温10℃・31円/kWh。panasonic.jp/danbo/products/<型番>/spec.html
+- 日射量：気象庁 平年値（1991〜2020年）全天日射量の月別・年平均（MJ/㎡）。東京12.7・札幌12.3・大阪13.6・福岡13.3・那覇14.5（年）。NEDO日射量データベース閲覧システムは接続できず、記事では「地点・傾斜角別の値はNEDOで確認できる」と案内するにとどめた。
+
+## 2026-12-01 Amazon確認結果（確認者：社長、確認日 2026-12-01）
+
+上の「Amazon.co.jp の確認は未実施」の項を、この結果で置き換える。4記事（solar-panel-osusume-hatsudenryou / solar-panel-denkidai-motowotoreru / denki-moufu-portable-power-nanjikan / shachuhaku-portable-power-erabikata）に反映済み。priceCheckedOn は「2026年12月1日」。価格はセール期間中の値を含む。
+
+| 商品名 | 結果 | ASIN | 価格（確認時） | 記事の表記 | 販売元 / 根拠 |
+|---|---|---|---|---|---|
+| Jackery SolarSaga 100（JS-100F） | 確認済み | B07WDMXLHM | ¥22,620 | ¥22,600前後 | Jackery Japan。在庫あり。登録情報 品番・型番 JS-100F |
+| EcoFlow 220W軽量両面ソーラーパネル | 確認済み | B0GLFB4KNF | ¥49,550 | ¥49,500前後 | EcoFlow Direct-JP。通常2〜3日以内に発送。タイトル一致 |
+| EcoFlow 160W軽量両面ソーラーパネル | 確認済み | B0H9L4RFN3 | ¥24,800 | ¥24,800前後 | EcoFlow Direct-JP。通常2〜3日以内に発送。タイトル一致（2025新型） |
+| Anker Solix PS100 Compact | 確認済み | B0DF2G7QYH | ¥29,393 | ¥29,400前後 | AnkerDirect。在庫あり。登録情報 メーカー型番 A2435 |
+| Jackery SolarSaga 200（JS-200E） | 確認済み | B0B5SP4ZCV | ¥51,960 | ¥52,000前後 | Jackery Japan。在庫あり。登録情報 メーカー型番 JS-200E、重量6.5kg |
+| Anker Solix PS200（A2436、片面の旧型） | 確認済み | B0CWZ2CL56 | ¥69,990 | ¥70,000前後 | AnkerDirect。残り10点。登録情報 メーカー型番 A2436、商品の重量7.9kg（メーカー公開値は約8.1kg。記事は両方を併記） |
+| Jackery 240 New（再確認） | 確認済み | B0CZ7145K1 | ¥29,520 | ¥29,500前後 | Jackery Japan。11/30と同じ価格 |
+| Jackery 1000 New V3・500 New、EcoFlow DELTA 3 Plus、Anker Solix C1000 Gen 2（再確認） | 確認済み（別の担当が12/1に確認） | 11-30 の表のとおり | 11/30と同じ | 11-30 の表のとおり | 価格・在庫とも11/30と同じ |
+| （参考）Anker Solix PS200 Dual | 記事には商品として載せていない | B0FHQ57BS3 | ¥41,900 | — | PS200の後継。記事のPS200の箇所に「Dualもあり、確認時点の価格ではDualのほうが安い」と記載。Dualの仕様はAnker公式で未確認のため書いていない |
+
+Amazonのカテゴリ：ソーラーパネル6点とも「DIY・工具・ガーデン › 住宅用設備・製品 › 発電設備 › 太陽光パネル」。
+
+## 2026-12-01 レビュー指摘への対応で追記した出どころ（4記事）
+
+いずれも 2026-12-01 に各メーカー公式ページで確認した値（アプリ内ブラウザで閲覧）。
+
+| 項目 | 値 | 出どころ |
+|---|---|---|
+| Jackery SolarSaga 100W（JS-100F）の防水等級 | IP68（※Output端子は防水ではない） | jackery.jp/products/jackery-solarsaga-100（製品ページの構造化データ「防水等級 IP68」・説明文） |
+| Jackery SolarSaga 200W（JS-200E）の防水等級・変換効率・展開サイズ | IP68／変換効率25%／展開サイズ 2279×597×25mm（収納 600×597×40mm） | jackery.jp/products/jackery-solarsaga-200-js200a（構造化データ・仕様表） |
+| EcoFlow 220W軽量両面の防水・展開寸法 | IP68準拠／展開 227.0×59.8×2.6cm | jp.ecoflow.com/products/ecoflow-220w-solar-panel-light 製品仕様 |
+| EcoFlow 160W軽量両面の防水 | IP68準拠 | jp.ecoflow.com/products/ecoflow-160w-solar-panel-new 製品仕様 |
+| Anker ソーラーパネルの並列接続 | 「複数枚並列接続する際は別売りのMC4 3股コネクタを使用」「同じ製品同士で接続」 | ankerjapan.com/products/a2436・a2435 のご注意欄 |
+| Jackery 1000 New V3 のアプリ機能 | ピーク・オフピークの時間帯をアプリで設定すると、高い時間帯はバッテリーから給電し安い時間帯に自動で充電 | jackery.jp/products/explorer-1000-new-v3 |
+| Anker Solix C1000 Gen 2 のAC充電時間 | 超急速充電モード（アプリで設定）約54分／通常モード約60分 | ankerjapan.com/products/a1763。当担当が読めたのは「専用アプリで超急速充電モード設定時。通常モードでは約60分」の注記まで。約54分の数値は同日の他担当の記録（同ページ）による |
+| パナソニック電気毛布の寸法 | DB-U13T 約140×80cm／DB-RM4M 約188×137cm（標準寸法） | panasonic.jp/danbo/products/DB-U13T/spec.html・DB-RM4M/spec.html |
+
+editorial-policy.md の「数字の前提」に「走行充電の係数 0.9（編集部の想定）」を1行追加した。
+
+## 追加確認（2026-12-01、レビュー指摘への対応・2000Wh以上比較／UPS比較／リン酸鉄と三元系）
+
+| 確認した仕様 | 内容 | 出どころ |
+|---|---|---|
+| Anker Solix C1000 Gen 2 のAC充電時間 | 「専用アプリで超急速充電モード設定時」54分、「通常モードでは約60分」。急がない場合は通常モード（入力1200W）でバッテリー寿命を長持ちさせられるとの注記あり | ankerjapan.com/products/a1763 |
+| Anker のつなぎっぱなし時の扱い | C2000 Gen 2 の製品ページに「過充電防止機能によりコンセントに繋いだままでも劣化しません」「100%満充電で保管可能」。C1000 Gen 2 の製品ページでは同様の記載を確認できず（UPS記事ではC2000 Gen 2の説明として記載） | ankerjapan.com/pages/solix-c2000-gen2 |
+| Jackery 1000 New V3 のバイパス給電 | 「バイパス給電方式を採用しているため、電力はバッテリーを経由せず直接家電へ供給されます」 | jackery.jp/products/explorer-1000-new-v3 |
+| Jackery 1000 New V3 のAC充電時間 | ACコンセント73分、緊急充電モード50分 | jackery.jp 製品ページ（充電時間の表） |
+| EcoFlow DELTA 3 Plus の Storm Guard | 「Storm Guard」機能で悪天候の警報発令時にスマホへ通知・充電を優先 | jp.ecoflow.com/products/delta-3-plus（販売ページ） |
+| EcoFlow DELTA 3 Plus の拡張 | 「DELTA 3 専用エクストラバッテリーは、DELTA 3 だけでなく DELTA 3 Plus にもご利用いただけます」。エクストラバッテリーは1,024Wh・4,000サイクル後80%以上・約9.6kg | jp.ecoflow.com/products/delta-3-extra-battery |
+| EcoFlow DELTA 3 Max Plus の拡張ハブ・ソーラー入力 | 「エクストラバッテリーを2台接続するには、拡張ハブ（別売り）が必要」。仕様表の入力ポート「ソーラー（500W）×2」、シリーズ比較表「1,000W（500W x2）」 | ecoflow.com/jp/delta-3-max-series-portable-power-station・jp.ecoflow.com 販売ページ |
+| EcoFlow DELTA 3 Max／Max Plus のUPS表記 | シリーズページは「10ミリ秒未満のUPS」、Max Plus 販売ページは「本機能は、無停電電源装置 (UPS)機能ではありません」と注記（表記が分かれる） | 同上 |
+| BLUETTI AORA 100 V2 の重量・サイクル | サポートページFAQ：約11.3kg・4,000回以上。公式サイトの製品説明：約11.5kg・3,000回（11/30記録）。記事では併記 | support.bluettipower.com/ja-jp/products/aora100v2 |
