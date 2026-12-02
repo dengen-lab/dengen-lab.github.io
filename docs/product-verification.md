@@ -195,3 +195,39 @@ editorial-policy.md の「数字の前提」に「走行充電の係数 0.9（�
 
 - 防災備蓄の記述（社長の指示による）：農林水産省は食品を「最低でも3日分、できれば1週間分」、内閣府の防災情報ページは広域災害で1週間以上の備蓄が望ましいとしている。当担当は公式ページを開いて確認していない。
 - 訂正（社長判断）：BLUETTI ¥139,800・EcoFlow ¥149,600 は、実売の通常価格かが確認できない取り消し線の参考価格として扱う。portable-power-teikaku-shunkan-saidai-chigai では確認時点の価格（¥62,910・¥83,125）で計算し、参考価格は併記のみ。価格による順位づけはしない。
+
+---
+
+## 2026-12-03 追記（新規3本：リコール調べ方・保管方法・ポータブル冷蔵庫）
+対象記事: portable-power-recall-shirabekata / portable-power-hokan-nagaikikan / portable-reizouko-portable-power-nanjikan
+確認日: 2026-12-03。自分専用のタブ（tab-14）で Amazon.co.jp の商品ページ（#productTitle・価格・在庫・販売元・登録情報）と公式ページを開いて確認。
+
+| 商品名 | 結果 | ASIN | 価格（確認時） | 記事の表記 | 根拠 |
+|---|---|---|---|---|---|
+| EcoFlow GLACIER Classic 35L（冷蔵庫） | 確認済み（注意あり） | B0DX765NRL | ¥69,223（-30%、参考価格¥98,890の取り消し線表示） | ¥69,000前後。参考価格は通常価格として扱わない | 販売元 EcoFlow Direct-JP、ブランド EF ECOFLOW、容量35L、ドアの数1。タイトルにメーカー名・型番「Ecoflow Glacier Classic 35L」。注意：タイトルに「2室」とあるが、公式仕様は「1室冷蔵冷凍可能」。記事では「2室」と書かない。販売手数料率2.00% |
+| Anker Solix EverFrost 2 40L | 確認済み | B0DSPZ56JQ | ¥65,990（-40%、参考価格¥109,900） | ¥110,000前後（公式の通常価格¥109,900）＋セール中¥66,000前後 | 出荷元Amazon／販売元AnkerDirect、在庫あり、型番 A17A4。タイトルにAnker・EverFrost 2・40L。Anker公式（ankerjapan.com/products/a17a4）は¥109,900が通常、¥65,990が12/7までのセール表示。販売手数料率2.00% |
+| Jackery 500 New | 確認済み（再確認） | B0FBRK8GSP | ¥52,350（-25%、参考価格¥69,800の表示あり） | ¥52,000前後（販売価格のみ。参考価格は通常価格として扱わない） | 販売元 Jackery Japan、在庫あり。以前の確認時（12/2）は割引表示なしだったが、今回は参考価格表示あり |
+| Jackery 1000 New V3 | 確認済み（再確認） | B0H6FNJFJJ | ¥76,860（-30%、参考価格¥109,800の表示あり） | ¥77,000前後（同上） | 販売元 Jackery Japan、在庫あり |
+
+### 公式ページから取った数値（2026-12-03）
+- EcoFlow GLACIER Classic 35L（ecoflow.com/jp/glacier-classic-portable-refrigerator/specs）：35L、1室冷蔵冷凍可能、定格出力55W、AC入力最大95W、消費電力 165Wh/24時間（0.57Ah/h・周囲25℃・庫内4℃）／520Wh/24時間（1.8Ah/h・庫内-18℃）、バッテリー稼働時間43時間（25℃・エコモード）、重量20.5kg、動作音<38.5dB、保証2年。専用バッテリーパック298Wh（NCM、800サイクルで80%）は別欄で、同梱物の一覧には含まれない。公式の価格は確認できず。
+- Anker Solix EverFrost 2 40L（ankerjapan.com/products/a17a4）：40L、バッテリー288Wh、同梱バッテリー1個で約52時間／別売り併用で最長約105時間（25℃・庫内4℃・Ecoモード）、約25.5kg（バッテリー1個含む）、設定温度-20〜20℃、AC充電約3.6時間、リン酸鉄。消費電力（W・Wh）の数値は確認できず。記事の「約5.5W・約133Wh/24時間」は288÷52からの編集部の逆算。
+- Jackery 500 New・1000 New V3 のスペックは、上の12/3記録（jackery.jp 公式）と同じ。
+
+### 保管（portable-power-hokan-nagaikikan）の出どころ
+| メーカー | 内容 | 出どころ |
+|---|---|---|
+| DJI Power 500 | 保管残量50〜70%（理想約60%）、3〜4か月ごとに確認、約6か月に1回15%未満まで放電→電源OFF→2時間以上→標準充電で100%。保管環境温度-10〜45℃、充電0〜45℃、給電-10〜45℃ | dji.com/jp/power-500/faq、/specs |
+| Jackery | 保管60〜80%・3か月ごと確認・60%を切ったら充電、保管時-10〜40℃・充電0〜40℃・使用-10〜40℃、室温15〜25℃・湿度60%以下（2026-11-20更新）。別記事は80%以上・2〜3か月に一度確認、100%保管で1年自然放電5%（25±3℃）（2026-08-20更新）。数字が記事間で食い違う | jackery.jp/blogs/power-station/instructions-maintenance、/portable-power-station-self-discharge（公式ブログ・取扱説明書ではない） |
+| PECRON E500LFP | 約60〜80%、満充電・完全放電での長期保管は劣化の可能性。動作温度は充電0〜45℃・放電-20〜45℃。保管温度の記載は確認できず | pecron.jp 製品ページのFAQ |
+| EcoFlow | 保管60〜80%、室温15〜25℃・湿度40〜60%、40℃以上は劣化を早める、3か月に1度起動して50〜80%まで充電、同記事に「最低1か月に1度は充電」の記載もあり | ecoflow.com/jp/blog/storage-method-for-portable-power-station（公式ブログ） |
+| Anker Solix C1000 Gen 2 | 長期保管前は100%まで充電し主電源OFF、炎天下の車内・トランク等で使用・保管しない、ファームウェア更新の案内 | ankerjapan.com/products/a1763 の注意書き |
+| Anker Solix C800 Plus / F3000 | 主電源OFF、乾燥した涼しい環境、30%以下なら100%まで充電、少なくとも3か月に一度は100%まで充電 | ankerjapan.com/blogs/faq/solix-c800-plus-portable-power-station、…/anker-solix-f3000-portable-power-station |
+
+### 公的ページ（portable-power-recall-shirabekata）
+- 経済産業省 リコール情報 https://www.meti.go.jp/product_safety/recall/index.html（日付順一覧・製品別。製品・企業ごとの検索はNITEを案内。掲載時にXでも発信）。RIVER Pro の個別ページ file/260205-1.html（型番 EFRIVER600PRO-JP／EFRIVER600PRO-EB-JP、2020年11月〜2024年4月、回収・交換（ギフトチケットまたは新製品へ交換）、最終更新2026年9月24日）。
+- 経済産業省「ポータブル電源の安全性要求事項（中間とりまとめ）について」（最終更新2024年4月4日）：電気用品安全法の規制対象外、事故（全て火災）増加傾向。
+- 消費者庁 リコール情報サイト https://www.recall.caa.go.jp/ （カテゴリー・検索・新規登録情報・メールサービス、消費者ホットライン188、NITEへのリンク）。
+- NITE 製品事故情報・リコール情報 https://www.nite.go.jp/jiko/jikojohou/index.html（NITE SAFE-Lite）。NITE 2026年7月15日発表（prs260715.html）：2021〜2025年のリチウムイオン電池搭載製品の事故2,140件、3つのC。
+- 経産省一覧のポータブル電源・蓄電池の行数（年別）は一覧ページ（2026-12-03時点）から編集部が数えた：2020〜22年2、2023年1、2024年4、2025年2、2026年2。
+- 取得できなかった・使わなかったもの：EFDELTA（2025年2月）の個別ページは公式ページを開けず、記事には書かず。経産省ページはWebFetchが403のため、ブラウザで確認。
