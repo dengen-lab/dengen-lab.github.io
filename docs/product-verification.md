@@ -231,3 +231,61 @@ editorial-policy.md の「数字の前提」に「走行充電の係数 0.9（�
 - NITE 製品事故情報・リコール情報 https://www.nite.go.jp/jiko/jikojohou/index.html（NITE SAFE-Lite）。NITE 2026年7月15日発表（prs260715.html）：2021〜2025年のリチウムイオン電池搭載製品の事故2,140件、3つのC。
 - 経産省一覧のポータブル電源・蓄電池の行数（年別）は一覧ページ（2026-12-03時点）から編集部が数えた：2020〜22年2、2023年1、2024年4、2025年2、2026年2。
 - 取得できなかった・使わなかったもの：EFDELTA（2025年2月）の個別ページは公式ページを開けず、記事には書かず。経産省ページはWebFetchが403のため、ブラウザで確認。
+
+---
+
+## 2026-12-03 追記（新規4本：小型200〜300Wh比較・ソーラーセット比較・Jackery対EcoFlow・PSE）
+対象記事: portable-power-kogata-200-300wh-hikaku / portable-power-solar-panel-set-hikaku / jackery-ecoflow-hikaku-docchi / portable-power-pse-denki-yohin-anzenho
+確認日: 2026-12-03。自分専用のタブ（tab-5）で Amazon.co.jp の商品ページ（#productTitle・価格・在庫・販売元・登録情報）と公式ページを開いて確認。記事の priceCheckedOn は「2026年12月3日」。取り消し線の参考価格は通常価格として扱わない（本文でも順位づけに使わない）。
+
+### 新規に確認した ASIN
+| 商品名 | 結果 | ASIN | 価格（確認時） | 記事の表記 | 販売元 / 根拠 |
+|---|---|---|---|---|---|
+| EcoFlow RIVER 3（230） | 確認済み | B0DB5Y5JZR | ¥23,560（-24%、参考¥30,900） | ¥23,600前後（確認時点は24%引きの表示あり） | 出荷元/販売元 EcoFlow Direct-JP。カートボタンあり。タイトル「EcoFlow RIVER 3 ポータブル電源 230Wh AC定格300W /サージ600W …」。商品の重量3.5kg、保証内容「2年間の保証」、比較表で LFP 3000+(80%+)・AC充電約1時間 |
+| PECRON E300LFP | 確認済み | B0D2CV45D1 | ¥23,800 | ¥23,800前後（公式サイトに通常価格¥41,328の表示あり） | 販売元 PECRON-JP。在庫あり、カートボタンあり。型番 E300lfp／メーカー型番 E300LFP-PA、重量4.8kg、保証「24＋6ヶ月」。公式（pecron.jp）も¥23,800（取り消し線¥41,328） |
+| Anker Solix C1000 Gen 2＋PS200 Dual セット | 確認済み | B0FR4TD24N | ¥95,890（-50%、参考¥189,900） | ¥95,900前後 | 出荷元/販売元 AnkerDirect。通常4〜5日以内に発送、カートボタンあり。同梱コンポーネントに PS200 Dual・MC4＆XT-60iケーブル等。保証「ソーラーパネル60ヶ月／電源18ヶ月＋会員限定42ヶ月延長」 |
+| Anker Solix C1000 Gen 2＋PS400 Dual セット | 確認済み | B0FR4GS4L9 | ¥109,900（-49%、参考¥214,900） | ¥109,900前後 | 出荷元/販売元 AnkerDirect。カートボタンあり。型番 A1763／保証「最大5年保証」（パネル・電源の内訳は記載なし） |
+| EcoFlow DELTA 3 Plus＋160W軽量両面 セット | 確認済み | B0DB5WZC15 | ¥99,800（-48%、参考¥192,500） | ¥99,800前後 | 出荷元/販売元 EcoFlow Direct-JP。カートボタンあり。型番 DELTA 3 Plus+160W、保証「5年間のメーカー保証」。同一ページのバリエーション：単品 B0DB5WRJWN ¥83,125／+220W B0DB5TKW25 ¥109,800／+600W B0H99T6F9N ¥113,000／+160W×2 B0HJ64MQSB ¥123,310 |
+| EcoFlow DELTA 3 Plus＋220W軽量両面 セット | 確認済み | B0DB5TKW25 | ¥109,800（-50%、参考¥218,900） | ¥109,800前後 | 出荷元/販売元 EcoFlow Direct-JP。残り17点、カートボタンあり。型番 DELTA 3 Plus+220W、保証「5年間のメーカー保証」 |
+| EcoFlow DELTA 3 Classic＋160W軽量両面 セット | 確認済み | B0FZL86GXC | ¥77,900（-49%、参考¥153,700） | ¥77,900前後 | 出荷元/販売元 EcoFlow Direct-JP。カートボタンあり。型番 DELTA 3 Classic+160W、保証「メーカー5年保証」 |
+
+### 単品の再確認（セット差額の計算に使用）
+| 商品 | ASIN | 価格（2026-12-03） | 備考 |
+|---|---|---|---|
+| Anker Solix C1000 Gen 2 | B0FK9YH385 | ¥68,990（-47%） | 検索結果・バリエーション一覧の価格 |
+| Anker Solix PS200 Dual（200W） | B0FHQ57BS3 | ¥41,900（-40%、参考¥69,990） | 販売元 AnkerDirect、在庫あり、重量4.8kg、型番 AS320 |
+| Anker Solix PS400 Dual（400W） | B0FHQ4XJSR | ¥59,990（-40%、参考¥99,990） | 販売元 AnkerDirect、在庫あり、重量9.95kg、型番 AS340、保証「最大5年保証」 |
+| EcoFlow DELTA 3 Plus | B0DB5WRJWN | ¥83,125（-44%） | 出荷元/販売元 EcoFlow Direct-JP、在庫あり、保証5年 |
+| EcoFlow DELTA 3 Classic | B0G8DVFCPP | ¥62,800（-43%、参考¥109,700） | 出荷元/販売元 EcoFlow Direct-JP、在庫あり、保証5年 |
+| EcoFlow 160W軽量両面（2025新型） | B0H9L4RFN3 | ¥24,800（-16%） | 12/1と同額 |
+| EcoFlow 220W軽量両面 | B0GLFB4KNF | ¥49,550（-40%、参考¥82,500） | 12/1と同額 |
+| Jackery SolarSaga 200（JS-200E） | B0B5SP4ZCV | ¥51,960 | 検索結果の価格（12/1と同額） |
+| EcoFlow DELTA 3 Max | B0FPCD866Z | ¥109,800（-48%、参考¥209,980） | 出荷元/販売元 EcoFlow Direct-JP、保証5年、重量20.3kg |
+| Jackery 240 New | B0CZ7145K1 | ¥29,520（-10%、参考¥32,800） | 出荷元/販売元 Jackery Japan、型番 JE-240A、重量3.6kg、保証「3+2年」 |
+| Jackery 1000 New V3 | B0H6FNJFJJ | ¥76,860（-30%、参考¥109,800） | 販売元 Jackery Japan、在庫あり、型番 JE-1000G、保証「3+2年」 |
+| Jackery 2000 New V2 | B0DBHS1S3V | ¥109,890（-45%、参考¥199,800） | 販売元 Jackery Japan、在庫あり |
+
+### 不採用にしたもの
+| 商品 | 理由 |
+|---|---|
+| Anker Solix C300（B0D5XGP6CW ¥45,980／B0D5X53BFC ¥45,000） | 販売元が第三者（COLORFUL SHOP／エキスパートショップ本店）。AnkerDirectの出品を確認できず |
+| Anker Solix C300＋PS60 セット（B0DFCNY76R ¥59,800） | 第三者出品（榊-sakaki）・残り1点 |
+| JVCケンウッド Victor BN-RF250-CA（B0CPHTX6Q7） | ¥228,000でカートボタンなし |
+| EcoFlow DELTA 3 Max Plus＋160W×2（B0HJ5RDBNZ）／＋220W（B0HCYP6GXS） | 登録情報のメーカー型番が「D2M+HandTruck」で、同梱内容がタイトルと一致するか確認できず |
+| BLUETTI AORA 100 V2＋130W（B0GX12LNBZ ¥79,650） | 同梱パネルの型番が不明で、単品のパネルと比較できず |
+| Jackery 2000 New V2＋200W（B0DBQCN7HZ ¥157,520） | 同梱パネルの型番が商品ページに書かれていない。記事では「参考」として本文の1段落のみ（製品カードには入れていない） |
+
+### 公式ページから取った数値（2026-12-03）
+- EcoFlow RIVER 3（jp.ecoflow.com/products/river-3-portable-power-station）：容量230Wh、定格300W（X-Boost時450W）、3,000サイクル後も初期容量の80%、ソーラー入力最大110W（最短2.6時間）、AC充電1時間で0〜100%、UPS 20ミリ秒未満。公式ストア価格 ¥34,800（通常¥52,900の表示）。
+- EcoFlow 保証表（jp.ecoflow.com/pages/warranty-policy）：DELTA 3 Plus／DELTA 3 Max／DELTA 3 Max Plus／DELTA 3 Classic（1024Wh）=5年、RIVER 3=2年、160W軽量両面ソーラーパネル=5年。220W軽量両面ソーラーパネルの行は見当たらず（220W両面Gen2などは1年）。保証が適用される販売先として Amazon.co.jp内の「EcoFlow Japan」「EcoFlow JP」「EcoFlow Direct」等を列挙し、それ以外の出品者から買った製品はメーカー保証の対象外。
+- EcoFlow DELTA 3 Max（ecoflow.com/jp/delta-3-max-series-portable-power-station）：2,048Wh、約20.3kg、定格2,200W、X-Boost 2,700W、ソーラー入力500W、容量拡張不可、保証5年。サイクル寿命は同ページで確認できず。
+- Jackery 1000 New V3（jackery.jp/products/explorer-1000-new-v3）：「公式サイトで購入日から3年の保証に加えて、2年の自動延長保証（登録不要）」「3年保証＋延長2年無料｜公式サイト限定特典」。
+- PECRON E300LFP（pecron.jp/products/pecron-e300lfp-portable-power-station）：288Wh、リン酸鉄、サイクル寿命3,500回以上（初期容量の80%以上）、定格600W（UPS出力600W、8〜20ms）、USB-C PD最大100W出力・最大45W入力、AC充電最大300W・最短約1.2時間、充電0〜45℃・放電-20〜45℃、重量約4.8kg、保証24か月＋公式登録で6か月。価格 ¥23,800（取り消し線¥41,328）、E300LFP＋100Wソーラーパネルのセットは¥39,900（取り消し線¥70,182）。
+- けいさん工房の「mAh⇔Wh 換算・機内持ち込み判定」：https://keisan-kobo.github.io/tools/mah-wh/（トップページのリンクから存在を確認）。
+
+### PSE記事（portable-power-pse-denki-yohin-anzenho）の出どころ
+経産省の次の3ページをブラウザで開いて全文を確認した（2026-12-03）。WebFetchは経産省が403のためブラウザを使用。
+- 「ポータブル電源の安全性要求事項（中間とりまとめ）について」https://www.meti.go.jp/product_safety/consumer/system/potaburu-denngenn-youkyuu.html（最終更新2024年4月4日）：電気用品安全法の規制対象外、事故（全て火災）が増加傾向、2024年2月に安全性要求事項（中間とりまとめ）、関係者に活用を要請。
+- 「モバイルバッテリーに関するFAQ」https://www.meti.go.jp/policy/consumer/seian/denan/mlb_faq.html（最終更新2026年8月7日）：Q.1（単電池1個あたり400Wh/L以上が対象）、Q.4（交流100Vも出力できるポータブル電源は蓄電池に該当せず非対象）、Q.5（UPS非対象）、Q.10・Q.13・Q.14・Q.17・Q.21 ほか。
+- 「トピックス」https://www.meti.go.jp/policy/consumer/seian/denan/topics.html（最終更新2026年8月7日）：平成30年2月1日付の通達改正でモバイルバッテリーが規制対象化、平成31年2月1日以降はPSEマークのないものは販売禁止。
+- **確認できなかったもの（記事では断定していない）**：①2026年8月31日のモバイルバッテリー第三者検査義務化の方針案——検索結果の見出し・要約（日本経済新聞・朝日新聞・Yahoo!ニュース・METI Journal・経産省PDFの抜粋）で存在を確認しただけで、一次資料の本文は開けていない（METI Journalはブラウザで未承認サイト、経産省PDFは新規タブ/ダウンロードになり読めず）。②Sマーク追加基準（2024年6月3日制定）——SCEA・JQAのページの検索結果の抜粋のみ。③「付属のACアダプターなどはPSEの対象」——（2026-12-03 レビューで更新）経産省「リチウムイオン蓄電池に関するFAQ」（https://www.meti.go.jp/policy/consumer/seian/denan/lithium_faq.html、最終更新2026年8月7日）Q6に、ハンディファン（直流機器）の例として「リチウムイオン蓄電池、充電用のACアダプター（直流電源装置）を同梱する場合は、それらの付属品は電安法の規制対象」とある。個別のポータブル電源の付属品がどの品目に当たるかは不明のため、既存記事は「ACアダプターなど電気用品に当たる付属品にはPSEマークが必要です。対象かどうかは経済産業省の資料で確認してください」に統一した。同FAQ Q7：機器に装着されたリチウムイオン蓄電池は規制対象外。④リン酸鉄電池の単電池が400Wh/L以上か。⑤直流・USBのみの「ポータブル電源」が対象か。
