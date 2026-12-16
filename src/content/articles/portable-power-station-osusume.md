@@ -3,7 +3,7 @@ title: ポータブル電源おすすめ比較｜容量別に1Whあたりの価�
 slug: portable-power-station-osusume
 description: ポータブル電源7機種を、容量(Wh)・定格出力・サイクル寿命から計算した「1Whあたりの価格」と「1サイクル・1kWhあたりの寿命コスト」で比較。冷蔵庫・スマホ・ノートPCが何時間使えるかの早見表つきで、容量別の選び方を整理します。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-16
 priceCheckedOn: "2026年11月30日"
 category: portable-power
 type: comparison
@@ -111,6 +111,9 @@ quickPicks:
   - label: 停電が数日続く想定
     product: 5
     reason: 確認時点（セール中）の価格では1Wh単価が最も安く、冷蔵庫を2日程度動かせる容量
+  - label: 一泊の車中泊・スマホと照明中心
+    product: 6
+    reason: 約5.7kgと軽く、電気しき毛布なら一晩に届く計算。定格500Wのため、電気ケトルや電子レンジは使えない
 flow:
   title: あなたに合うポータブル電源はどれ？
   start: q1
@@ -261,7 +264,7 @@ X-Boost（EcoFlow）や電力リフト（BLUETTI）といった機能は、電�
 - 停電が数日続く想定：Jackery 2000 New V2。確認時点（セール中）の価格では1Wh単価が最も安く、冷蔵庫を2日程度動かせる容量です。
 - 持ち運び重視の一泊・入門用：Jackery 500 New（約5.7kg）、スマホ中心なら240 New（約3.6kg）。
 
-1,000Whクラスの4機種をさらに詳しく比べたい場合は「[1000Whクラスのポータブル電源比較](/articles/portable-power-1000wh-hikaku/)」をご覧ください。
+1,000Whクラスの4機種をさらに詳しく比べたい場合は「[1000Whクラスのポータブル電源比較](/articles/portable-power-1000wh-hikaku/)」をご覧ください。JackeryとAnkerの2機種で迷っているなら、「[JackeryとAnkerはどっち？](/articles/jackery-anker-1000wh-docchi/)」で違いを整理しています。
 
 ## 安全面で確認しておきたいこと
 

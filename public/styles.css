@@ -274,6 +274,11 @@ a:hover { text-decoration: underline; }
 @media (max-width: 640px) {
   .qp-row { grid-template-columns: 1fr; }
   .qp-cta { justify-content: flex-start; }
+  /* スマホで押しやすいように、ボタンの高さを44px以上にして横幅いっぱいに並べる */
+  .qp-cta .btn, .flow-cta .btn, .pc-cta .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 44px; flex: 1 1 8em;
+  }
 }
 
 /* 囲み枠 */

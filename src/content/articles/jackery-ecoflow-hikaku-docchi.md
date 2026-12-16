@@ -368,6 +368,6 @@ A. 容量クラスや時期で変わります。この記事の確認時点で�
 - サイクル回数は、残容量70%と80%でそろえて比べないと、差が大きく見えます。
 - 保証は年数に加えて、購入先と登録の条件を確認してください。価格は割引表示があるため、購入時に計算し直します。
 
-関連記事：[ポータブル電源おすすめ比較｜容量別に1Whあたりの価格と寿命コストで選ぶ](/articles/portable-power-station-osusume/)／[1000Whクラスのポータブル電源比較](/articles/portable-power-1000wh-hikaku/)／[2000Whクラス以上のポータブル電源比較](/articles/portable-power-2000wh-hikaku/)
+関連記事：[JackeryとAnkerはどっち？1,000Whクラスの違い](/articles/jackery-anker-1000wh-docchi/)／[ポータブル電源おすすめ比較｜容量別に1Whあたりの価格と寿命コストで選ぶ](/articles/portable-power-station-osusume/)／[1000Whクラスのポータブル電源比較](/articles/portable-power-1000wh-hikaku/)／[2000Whクラス以上のポータブル電源比較](/articles/portable-power-2000wh-hikaku/)
 
 ※仕様は各メーカーの公式ページ・公式の保証表・Amazon商品ページの公開値、コストと換算は記事内の式（変換効率・平均容量係数・直線劣化の仮定）にもとづく編集部の試算で、当サイトによる測定値ではありません。価格は2026年12月3日時点のAmazon.co.jpの販売価格で、確認時点ではセール中です。価格・仕様は変動するため、購入前に各販売ページでご確認ください。
