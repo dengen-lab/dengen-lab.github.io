@@ -295,11 +295,15 @@ function productButtons(p, rank, { small = false } = {}) {
 //       product: 1                 # products の番号（1始まり）か商品名。省略可
 //       name: 表示名               # product を指定しない場合だけ
 //       reason: 選ぶ理由を1文で
-export function quickPicksBox(picks, products = []) {
+//       affiliate: { amazon: ASIN } # products に載せない商品へ直接リンクするとき（name も書く）
+//   quickPicksTitle / quickPicksFoot: 見出しと下の注記を変えるとき（省略可）
+export function quickPicksBox(picks, products = [], { title, foot } = {}) {
   if (!Array.isArray(picks) || picks.length === 0) return "";
   const rows = picks
     .map((q) => {
-      const { p, rank } = findProduct(products, q.product);
+      const found = findProduct(products, q.product);
+      const rank = found.rank;
+      const p = found.p || (q.affiliate ? { name: q.name, affiliate: q.affiliate } : null);
       const name = q.name || p?.name || "";
       return `<li class="qp-row">
   <span class="qp-label">${esc(q.label || "")}</span>
@@ -311,12 +315,12 @@ export function quickPicksBox(picks, products = []) {
 </li>`;
     })
     .join("\n");
-  return `<aside class="quick-picks" aria-label="この記事の結論">
-<p class="qp-title">⏱ 先に結論（忙しい人向け）</p>
+  return `<aside class="quick-picks" aria-label="${esc(title || "この記事の結論")}">
+<p class="qp-title">${esc(title || "⏱ 先に結論（忙しい人向け）")}</p>
 <ul class="qp-list">
 ${rows}
 </ul>
-<p class="qp-foot">理由や比較の詳細は、このあとの本文で説明しています。</p>
+<p class="qp-foot">${esc(foot || "理由や比較の詳細は、このあとの本文で説明しています。")}</p>
 </aside>`;
 }
 

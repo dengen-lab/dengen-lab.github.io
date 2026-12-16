@@ -3,7 +3,7 @@ title: ポータブル電源は冬の寒さで使える？充電できない温�
 slug: portable-power-fuyu-teion-chuui
 description: 冬にポータブル電源を車内・屋外・玄関やベランダで使う・充電する・保管するときの注意をまとめました。メーカー公表の充電・放電温度の違い、容量が減って見える理由、結露、冷えた本体の充電手順を整理します。
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-16
 priceCheckedOn: "2026年12月14日"
 category: camp-shachuhaku
 type: guide
@@ -40,6 +40,15 @@ quickPicks:
   - label: 玄関・ベランダで保管している
     name: 保管温度の下限を下回らない場所へ
     reason: メーカーは屋外放置を避け、暖かい場所で保管するよう案内している。保管温度の下限は機種ごとに確認する
+  - label: "買うなら（給電の下限が低い）"
+    name: "Anker Solix C2000 Gen 2"
+    affiliate: { amazon: "B0FR4LJ6ZH" }
+    reason: "給電−20〜40℃・充電0〜40℃（米国公式サイトの解説記事の値。国内の表記は取扱説明書で確認）"
+  - label: "買うなら（持ち運び重視）"
+    name: "DJI Power 500"
+    affiliate: { amazon: "B0D8BQK43V" }
+    reason: "給電−10〜45℃・充電0〜45℃（公式の仕様ページの値）。512Wh・約7.3kg"
+quickPicksFoot: "買い足しが必要かは、置き場所の最低気温と使い方しだいです。温度は公式ページの公表値で、機種や型番で変わります。"
 flow:
   title: 今の置き場所で使って大丈夫？
   start: q1
@@ -71,6 +80,8 @@ flow:
 :::
 
 <!-- FLOW -->
+
+これから買う場合は、温度の範囲だけでなく、容量・重さ・価格も合わせて選びます。容量別の候補は[ポータブル電源おすすめ比較](/articles/portable-power-station-osusume/)にまとめています。
 
 ## 給電できる温度と充電できる温度は別物
 

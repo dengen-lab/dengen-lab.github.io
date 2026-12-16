@@ -186,7 +186,7 @@ function renderArticleBody(article) {
 
   // 結論ボックス（置き場所の指定がなければ本文の先頭）
   if (article.quickPicks) {
-    const box = `\n${compact(quickPicksBox(article.quickPicks, article.products))}\n`;
+    const box = `\n${compact(quickPicksBox(article.quickPicks, article.products, { title: article.quickPicksTitle, foot: article.quickPicksFoot }))}\n`;
     md = /<!--\s*QUICKPICKS\s*-->/.test(md)
       ? md.replace(/<!--\s*QUICKPICKS\s*-->/g, box)
       : box + "\n" + md;
