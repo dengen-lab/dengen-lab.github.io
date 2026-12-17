@@ -1,5 +1,5 @@
 ---
-title: ポータブル電源とソーラーパネルのセットは単品より得？Anker・EcoFlowのセット価格と単品合計を計算で比較
+title: ポータブル電源とソーラーパネルのセットは得？単品合計と価格を比較
 slug: portable-power-solar-panel-set-hikaku
 description: ポータブル電源とソーラーパネルのセット5種（Anker Solix C1000 Gen 2＋PS200/PS400 Dual、EcoFlow DELTA 3 Plus＋160W/220W、DELTA 3 Classic＋160W）の価格を、同じ日の単品価格の合計と比べて差額を計算。発電量・保証・重さも整理します。
 date: 2026-12-03

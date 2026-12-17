@@ -1,5 +1,5 @@
 ---
-title: JackeryとEcoFlowはどっちがいい？1Wh単価・サイクル寿命・保証を容量クラス別に比べて、条件ごとの向き不向きを整理
+title: JackeryとEcoFlowはどっちがいい？容量別に価格・寿命・保証を比較
 slug: jackery-ecoflow-hikaku-docchi
 description: JackeryとEcoFlowのポータブル電源を、小型（230〜256Wh）・1,000Whクラス・2,000Whクラスで比較。1Wh単価、サイクル寿命（残容量70%と80%の違い）、保証年数、重さ、ソーラー入力を並べ、使い方ごとの向き不向きを整理します。
 date: 2026-12-03
