@@ -3,7 +3,7 @@ title: JackeryとEcoFlowはどっちがいい？容量別に価格・寿命・�
 slug: jackery-ecoflow-hikaku-docchi
 description: JackeryとEcoFlowのポータブル電源を、小型（230〜256Wh）・1,000Whクラス・2,000Whクラスで比較。1Wh単価、サイクル寿命（残容量70%と80%の違い）、保証年数、重さ、ソーラー入力を並べ、使い方ごとの向き不向きを整理します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-20
 priceCheckedOn: "2026年12月3日"
 category: portable-power
 type: comparison
@@ -335,7 +335,7 @@ Jackeryの回数は70%、EcoFlowの回数は80%に到達する値です。劣化
 
 - スマホの充電だけが目的なら、大容量のモバイルバッテリーで足ります。
 - 停電時にスマホと照明だけが使えればよい場合は、小型機で足ります。容量別の選び方は「[ポータブル電源おすすめ比較](/articles/portable-power-station-osusume/)」にあります。
-- どちらにするか迷い続けて決まらない場合は、容量クラスと用途（防災・車中泊）を先に決めると、候補が自然に絞れます。
+- どちらにするか迷い続けて決まらない場合は、容量クラスと用途（防災・車中泊）を先に決めると、候補が自然に絞れます。車中泊なら「[車中泊向けポータブル電源の選び方](/articles/shachuhaku-portable-power-erabikata/)」で、必要な容量から決められます。
 
 <!-- AD -->
 
