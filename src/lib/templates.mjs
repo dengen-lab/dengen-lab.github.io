@@ -297,8 +297,7 @@ export function quickPicksBox(picks, products = [], { title, foot, cards = true 
 <ul class="qp-list">
 ${rows}
 </ul>
-<p class="qp-foot">${esc(foot || "理由や比較の詳細は、このあとの本文で説明しています。")}</p>
-</aside>`;
+${foot ? `<p class="qp-foot">${esc(foot)}</p>\n` : ""}</aside>`;
 }
 
 // ---- 選び方フローチャート ----------------------------------------------
