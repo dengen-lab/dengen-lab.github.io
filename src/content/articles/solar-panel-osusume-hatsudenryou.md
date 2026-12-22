@@ -3,7 +3,7 @@ title: ソーラーパネルおすすめ比較｜100W・200Wは1日に何Wh充�
 slug: solar-panel-osusume-hatsudenryou
 description: 折りたたみ式ソーラーパネル6製品を、1日の発電量の目安（出力×日照時間×0.7）と、ポータブル電源のソーラー入力上限・端子（MC4・XT60・DC7909・DC8020）との相性で比較。100W・200Wで満充電まで何日かかるかの早見表つきです。
 date: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: solar-panel
 type: comparison
@@ -111,11 +111,11 @@ flow:
     q_e: { q: "パネルの軽さを充電量より重視する？", yes: r_e160, no: r_e220 }
     q_a: { q: "毎回持ち運んで広げる使い方が中心？", yes: r_a100, no: r_a200 }
     r_j200: { result: "Jackery SolarSaga 200W（または100Wを2枚）", product: 5, text: "1000 New V3との組み合わせで満充電約7.5時間（メーカー公表）です。" }
-    r_j100: { result: "Jackery SolarSaga 100W", product: 1, text: "500 Newまでならこれ。500 Newの入力上限は200Wなので、200W×2枚にしても速くはなりません。" }
+    r_j100: { result: "Jackery SolarSaga 100W", product: 1, text: "240 New・500 New向けです。500 Newは200Wパネルなら約3.4時間、このパネルは約6.8時間です（メーカー公表）。2000 New V2などほかの機種は、この図の対象外なので、電源側の入力上限を確認してください。" }
     r_e160: { result: "EcoFlow 160W軽量両面ソーラーパネル", product: 3, text: "約3.8kg。DELTA 3 Plusとの組み合わせで満充電約8時間（メーカー公表）です。" }
     r_e220: { result: "EcoFlow 220W軽量両面ソーラーパネル", product: 2, text: "充電量重視なら。DELTA 3 Plusは入力ポートが2つ（各500W）あり、2枚目を追加する余地があります。" }
     r_a100: { result: "Anker Solix PS100 Compact", product: 4, text: "約3.5kgで6製品の中で最も軽く、格納時約27.7×35.5cmと小さくたためます。" }
-    r_a200: { result: "Anker Solix PS200", product: 6, text: "据え置きに近い使い方なら。入力上限600Wに対し、PS200なら3枚まで接続できるとメーカーが案内しています。" }
+    r_a200: { result: "Anker Solix PS200", product: 6, text: "据え置きに近い使い方なら。入力上限600Wに対し、PS200なら3枚まで接続できるとメーカーが案内しています。つなぐときは、MC4の3股コネクタ（別売）で並列につなぎます（直列につなぐと電圧が上がるため）。" }
     r_none: { result: "先にポータブル電源を選ぶ", text: "パネルは同じメーカーの電源と組み合わせるのが基本です。容量別の選び方は「ポータブル電源おすすめ比較」の記事を参照してください。" }
   note: "※どの組み合わせでも、電源側のソーラー入力上限（W・電圧）と端子を先に確認してください。"
 ---
@@ -258,7 +258,7 @@ flow:
 
 ### 組み合わせ別の結論
 
-- Jackeryの電源（240 New・500 New・1000 New V3）を持っている：500 Newまでなら SolarSaga 100W、1000 New V3なら SolarSaga 200W、または100Wを2枚。500 Newの入力上限は200Wなので、200W×2枚にしても速くはなりません。
+- Jackeryの電源（240 New・500 New・1000 New V3）を持っている：500 Newまでなら SolarSaga 100W、1000 New V3なら SolarSaga 200W、または100Wを2枚。500 Newは200Wパネルなら約3.4時間、100Wなら約6.8時間です（メーカー公表）。
 - EcoFlow DELTA 3 Plusを持っている：軽さ重視なら160W、充電量重視なら220W。入力ポートが2つ（各500W）あるので、2枚目を追加する余地があります。
 - Anker Solix C1000 Gen 2を持っている：持ち運び重視ならPS100 Compact、据え置きに近い使い方ならPS200。入力上限600Wに対し、PS200なら3枚まで接続できるとメーカーが案内しています。
 - これからポータブル電源とセットで選ぶ：容量別の選び方は「[ポータブル電源おすすめ比較](/articles/portable-power-station-osusume/)」、1,000Whクラスの比較は「[1000Whクラスのポータブル電源比較](/articles/portable-power-1000wh-hikaku/)」を参照してください。

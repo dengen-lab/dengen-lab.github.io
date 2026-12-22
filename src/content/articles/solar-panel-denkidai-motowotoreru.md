@@ -3,7 +3,7 @@ title: ポータブル電源＋ソーラーで電気代の元は取れる？ 年
 slug: solar-panel-denkidai-motowotoreru
 description: 折りたたみ式ソーラーパネルとポータブル電源で電気代の元は取れるのかを、気象庁の全天日射量の平年値（東京・札幌・大阪・福岡・那覇）と電気代31円/kWhから試算。使う日数別の回収年数と、電池の劣化コストを含めた場合の結果まで示します。
 date: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: solar-panel
 type: guide
@@ -69,10 +69,10 @@ chart:
 quickPicks:
   - label: 防災用・軽さ優先
     product: 3
-    reason: 約3.5kgと軽く、ベランダへの出し入れがしやすい
+    reason: 約3.5kgと軽く、ベランダへの出し入れがしやすい。Jackery（DC8020）の電源は端子が合うか確認
   - label: 防災用・発電量優先
     product: 1
-    reason: 200Wクラスで約5.1kgと軽く、毎日出し入れする負担が比較的小さい（電源側のソーラー入力が200W以上か確認）
+    reason: 200Wクラスで約5.1kgと軽く、毎日出し入れする負担が比較的小さい（EcoFlowの電源向け。他社製の電源との組み合わせは推奨されていません。Jackeryの1000 New V3・500 NewならSolarSaga 200W。240・400には非推奨）
   - label: 電源とセットで毎日充放電
     product: 4
     reason: 確認時点（セール中）の価格では、1,000Whクラスで寿命コストが最も低かった
