@@ -3,7 +3,7 @@ title: JackeryとEcoFlowはどっちがいい？容量別に価格・寿命・�
 slug: jackery-ecoflow-hikaku-docchi
 description: JackeryとEcoFlowのポータブル電源を、小型（230〜256Wh）・1,000Whクラス・2,000Whクラスで比較。1Wh単価、サイクル寿命（残容量70%と80%の違い）、保証年数、重さ、ソーラー入力を並べ、使い方ごとの向き不向きを整理します。
 date: 2026-12-03
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: portable-power
 type: comparison
@@ -279,7 +279,7 @@ Jackeryの回数は70%、EcoFlowの回数は80%に到達する値です。劣化
 ソーラーパネルを使うかどうかは、メーカーを選ぶうえで大きな分かれ道になります。
 
 - ソーラー入力：Jackery 1000 New V3は最大400W、EcoFlow DELTA 3 Plusは合計1,000W（500W×2）です。大きなパネルを複数枚つなぎたいなら、入力の上限が大きいほうが余裕があります。
-- パネルの組み合わせ：EcoFlowはDELTA 3 Plusについて、他社製パネルとの接続を推奨していません。Jackeryは、SolarSaga 100Wが同社のポータブル電源の全シリーズに対応すると案内しています（200Wは旧モデルの240・400での使用を推奨していません）。電源とパネルの相性の考え方は「[ソーラーパネルおすすめ比較](/articles/solar-panel-osusume-hatsudenryou/)」で、セット購入の損得は「[ポータブル電源とソーラーパネルのセット比較](/articles/portable-power-solar-panel-set-hikaku/)」で整理しています。
+- パネルの組み合わせ：EcoFlowはDELTA 3 Plusについて、他社製パネルとの接続を推奨していません。Jackeryは、SolarSaga 100Wが同社のポータブル電源の全シリーズに対応すると案内しています（240 Newは「DC8020 - USB-C」アダプター経由。200Wは旧モデルの240・400での使用を推奨していません）。電源とパネルの相性の考え方は「[ソーラーパネルおすすめ比較](/articles/solar-panel-osusume-hatsudenryou/)」で、セット購入の損得は「[ポータブル電源とソーラーパネルのセット比較](/articles/portable-power-solar-panel-set-hikaku/)」で整理しています。
 - 拡張：DELTA 3 Plusは専用エクストラバッテリーで最大5kWhまで増やせます。ただしつなぐ口（XT150）が1つのため、メーカーは専用バッテリー1台の増設をすすめています（専用バッテリー1台なら2,048Wh）。Jackery 1000 New V3の拡張は、公式ページで確認できませんでした。
 - AC充電：DELTA 3 Plusが最短56分、Jackery 1000 New V3が73分（緊急モード50分）です。どちらも、停電前に短時間で満充電にしたいときに役立ちます。
 - アプリ機能：Jackery 1000 New V3は、電気料金の時間帯をアプリで設定すると、高い時間帯はバッテリーから給電し、安い時間帯に自動で充電します。EcoFlow DELTA 3 Plusは、悪天候の警報で充電を優先する「Storm Guard」を備えます（いずれも公式ページ）。
