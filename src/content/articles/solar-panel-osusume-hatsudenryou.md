@@ -3,7 +3,7 @@ title: ソーラーパネルおすすめ比較｜100W・200Wは1日に何Wh充�
 slug: solar-panel-osusume-hatsudenryou
 description: 折りたたみ式ソーラーパネル6製品を、1日の発電量の目安（出力×日照時間×0.7）と、ポータブル電源のソーラー入力上限・端子（MC4・XT60・DC7909・DC8020）との相性で比較。100W・200Wで満充電まで何日かかるかの早見表つきです。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-22
 priceCheckedOn: "2026年12月1日"
 category: solar-panel
 type: comparison
@@ -50,7 +50,7 @@ products:
     rating: 3.9
     spec: "200W／開放電圧22V・短絡電流12.5A／約6.5kg／IP68／ケーブル側にUSB-C・USB-A（メーカー公開値）"
     pros: ["Jackery 1000 New V3との組み合わせで満充電約7.5時間（メーカー公表）", "ケーブルのコネクタにUSB-C・USB-Aがあり、スマホを直接充電できる", "変換効率25%・IP68の防水防塵（メーカー公表）"]
-    cons: ["約6.5kgで、EcoFlow 220W（約5.1kg）より重い", "旧モデルの240・400には出力が大きすぎるため推奨しないとメーカーが案内している"]
+    cons: ["約6.5kgで、EcoFlow 220W（約5.1kg）より重い", "ポータブル電源240・400には出力が大きすぎるため推奨しないとメーカーが案内している"]
     affiliate:
       amazon: "B0B5SP4ZCV"
       rakuten: ""
