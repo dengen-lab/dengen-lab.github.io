@@ -343,7 +343,7 @@ A. この記事の価格は、ブラックフライデーのセール期間中�
 
 - 確認時点（セール中）の価格では、1Wh単価が低いのはJackery 2000 New V2とEcoFlow DELTA 3 Max（約54円）です。
 - 寿命コストを計算できる3機種では、Jackery 2000 New V2が1kWhあたり約15.8円と最も低い計算です（残容量70%時点の回数で計算）。
-- 持ち運びも考えるなら20kg以下のJackery 2000 New V2かAnker Solix C2000 Gen 2、拡張や高出力を重視するならDELTA 3 Max Plus、200V家電まで動かしたいならDELTA Pro 3が候補です。
+- 持ち運びも考えるなら20kg以下の[Jackery 2000 New V2](amazon:B0DBHS1S3V)か[Anker Solix C2000 Gen 2](amazon:B0FR4LJ6ZH)、拡張や高出力を重視するなら[DELTA 3 Max Plus](amazon:B0HCYCCWGN)、200V家電まで動かしたいなら[DELTA Pro 3](amazon:B0H2YG5V1L)が候補です。
 - 2,048Whで冷蔵庫（年間300kWh）は約2日、生活家電込みで約1.4日が目安です。何日分備えるかを先に決めてから容量を選びましょう。
 
 関連記事：[ポータブル電源おすすめ比較｜容量別に1Whあたりの価格と寿命コストで選ぶ](/articles/portable-power-station-osusume/)／[1000Whクラスのポータブル電源比較](/articles/portable-power-1000wh-hikaku/)／[停電時に冷蔵庫は何時間動く？](/articles/teiden-reizouko-nanjikan/)

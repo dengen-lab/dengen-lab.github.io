@@ -321,7 +321,7 @@ A. エンジンを切った状態でシガーソケットから充電を続け�
 
 - 車中泊の容量は「一晩の消費電力量÷0.8」で計算。一泊・一人なら500Whクラス、二人・連泊なら1,000Whクラスが目安です。
 - シガーソケット充電の電力は「12V×電流」で100W前後。96Wなら2時間の運転で約173Wh、1,000Whクラスの満充電には約12時間かかります。
-- 毎回積み下ろすなら約5.7kgのJackery 500 New、積みっぱなしで容量重視ならJackery 1000 New V3やAnker Solix C1000 Gen 2が候補です。
+- 毎回積み下ろすなら約5.7kgの[Jackery 500 New](amazon:B0FBRK8GSP)、積みっぱなしで容量重視なら[Jackery 1000 New V3](amazon:B0H6FNJFJJ)や[Anker Solix C1000 Gen 2](amazon:B0FK9YH385)が候補です。
 - 夏の車内放置を避け、冬は充電できる温度範囲を確認しましょう。
 
 関連記事：[電気毛布はポータブル電源で何時間使える？](/articles/denki-moufu-portable-power-nanjikan/)／[1000Whクラスのポータブル電源比較](/articles/portable-power-1000wh-hikaku/)／[ソーラーパネルおすすめ比較](/articles/solar-panel-osusume-hatsudenryou/)
