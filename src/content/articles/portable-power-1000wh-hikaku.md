@@ -3,7 +3,7 @@ title: 1000Whクラスのポータブル電源比較｜Jackery・EcoFlow・Anker
 slug: portable-power-1000wh-hikaku
 description: 1,000Whクラスのポータブル電源4機種（Jackery 1000 New V3・EcoFlow DELTA 3 Plus・Anker Solix C1000 Gen 2・BLUETTI AORA 100 V2）を、1Wh単価・サイクル寿命・定格出力・重さ・充電時間で比較。使う頻度別の1回あたりコストも試算します。
 date: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年11月30日"
 category: portable-power
 type: comparison
@@ -84,7 +84,7 @@ flow:
     q2: { q: "毎日のように充放電して、長く使い倒す？", yes: r_jackery, no: q3 }
     q3: { q: "電気ケトルと冷蔵庫の同時使用など、消費電力の大きい家電を使う？", yes: r_bluetti, no: r_anker }
     r_eco: { result: "EcoFlow DELTA 3 Plus", product: 4, text: "専用エクストラバッテリーで5kWhまで拡張でき、ソーラー入力は最大1,000W。4機種で最も重く、確認時点（セール中）の価格では最も高くなります。" }
-    r_jackery: { result: "Jackery 1000 New V3", product: 1, text: "サイクル回数6,000回で、確認時点（セール中）の価格では、寿命まで使えば1kWhあたり約14.7円と最も低い計算です。" }
+    r_jackery: { result: "Jackery 1000 New V3", product: 1, text: "サイクル回数6,000回で、確認時点（セール中）の価格では、寿命まで使えば1kWhあたり約14.7円と最も低い計算です。10年で区切ると、毎日使う場合の1回あたりはAnkerのほうが安くなります（約18.9円と約21.1円）。10年より長く使う人向けです。" }
     r_bluetti: { result: "BLUETTI AORA 100 V2", product: 3, text: "定格1,800Wは4機種で最も高い値です。サイクル回数の表記が資料によって異なる点は、購入前に確認すると安心です。" }
     r_anker: { result: "Anker Solix C1000 Gen 2", product: 2, text: "年に数回の防災用なら本体価格を重視。確認時点（セール中）の価格では1Wh単価が約67円です（BLUETTI AORA 100 V2も本体価格が安い候補）。" }
   note: "※価格はブラックフライデー期間中の2026年11月30日時点の目安です。セール終了後は順位が入れ替わることがあります。"
