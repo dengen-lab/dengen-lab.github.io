@@ -22,7 +22,7 @@ products:
     price: "¥83,100前後（確認時点は44%引きの表示あり）"
     rating: 4.2
     spec: "1,024Wh／定格1,500W（X-Boost 2,000W）／リン酸鉄・4,000回で残容量80%以上／約12.5kg／AC充電最短56分／ソーラー入力合計1,000W（メーカー公開値）"
-    pros: ["公式の保証表で5年（EcoFlowが正規の販売先として挙げる店舗での購入が前提）", "ソーラー入力は合計1,000W（500W×2）で、大きなパネルを載せられる", "専用エクストラバッテリーで最大5kWhまで拡張できる（メーカー公表）"]
+    pros: ["公式の保証表で5年（EcoFlowが正規の販売先として挙げる店舗での購入が前提）", "ソーラー入力は合計1,000W（500W×2）で、大きなパネルを載せられる", "専用エクストラバッテリーで約2kWhに拡張できる（最大の約5kWhは、DELTA Pro 3用バッテリーと接続用の別売品が必要。メーカー公表）"]
     cons: ["約12.5kgで、同じ容量のJackery 1000 New V3より約1.9kg重い", "他社製のソーラーパネルとの接続を、EcoFlowは推奨していない"]
     affiliate:
       amazon: "B0DB5WRJWN"
@@ -94,7 +94,7 @@ quickPicks:
     reason: 約10.6kgとDELTA 3 Plusより約1.9kg軽い。公表サイクルは約6,000回（残容量70%）で、80%にそろえた換算ではDELTA 3 Plusと同じ約4,000回
   - label: ソーラーを大きく載せたい・後から容量を増やしたい
     product: 2
-    reason: ソーラー入力は合計1,000Wで、専用エクストラバッテリーで最大5kWhまで拡張できる
+    reason: ソーラー入力は合計1,000Wで、専用エクストラバッテリーで約2kWhに拡張できる（最大の約5kWhは、DELTA Pro 3用バッテリーと接続用の別売品が必要）
   - label: 2,000Whクラスで重さを抑えたい
     product: 3
     reason: 2,048Whで約18.6kg。DELTA 3 Max（約20.3kg）より約1.7kg軽い
@@ -104,7 +104,7 @@ flow:
   nodes:
     q1: { q: "ソーラーパネルを大きく載せたい、または容量を後から増やしたい？", yes: r_eco, no: q2 }
     q2: { q: "使いたい容量クラスは？", options: [{ label: "スマホ・PC中心の小型（300Wh前後）", next: r_small }, { label: "1,000Whクラス（防災・週末の車中泊）", next: r_1000 }, { label: "2,000Whクラス（冷蔵庫を約2日動かしたい）", next: r_2000 }] }
-    r_eco: { result: "EcoFlow DELTA 3 Plus", product: 2, text: "本体の容量は1,024Whです。ソーラー入力は合計1,000W、専用エクストラバッテリーで最大5kWhまで。約12.5kgとJackery 1000 New V3より重く、他社製パネルは推奨されていません。" }
+    r_eco: { result: "EcoFlow DELTA 3 Plus", product: 2, text: "本体の容量は1,024Whです。ソーラー入力は合計1,000W、専用エクストラバッテリーで約2kWhに拡張できる（最大の約5kWhは、DELTA Pro 3用バッテリーと接続用の別売品が必要）。約12.5kgとJackery 1000 New V3より重く、他社製パネルは推奨されていません。" }
     r_small: { result: "Jackery 240 New と EcoFlow RIVER 3", product: [5, 6], text: "保証はJackeryが3年＋2年、RIVER 3は2年。軽さと充電の速さはRIVER 3、容量はJackeryが上回ります。回数は、残容量80%にそろえた換算ではRIVER 3が多くなります（約2,667回と3,000回）。" }
     r_1000: { result: "Jackery 1000 New V3 と EcoFlow DELTA 3 Plus", product: [1, 2], text: "軽さはJackery、ソーラー入力・拡張性はEcoFlowです。サイクル回数は、残容量80%にそろえた換算では同じ約4,000回で、保証は条件を満たせばどちらも5年です。" }
     r_2000: { result: "Jackery 2000 New V2 と EcoFlow DELTA 3 Max", product: [3, 4], text: "重さはJackeryが約1.7kg軽く、EcoFlowはX-Boostと5年保証。DELTA 3 Maxはサイクル寿命を公式で確認できませんでした。DELTA 3 Maxは、公式ストアでは1月上旬より順次発送の予約販売です（2026年12月23日確認）。" }
