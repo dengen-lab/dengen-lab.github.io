@@ -3,7 +3,7 @@ title: JackeryとAnkerはどっち？1000 New V3とSolix C1000 Gen 2の違いを
 slug: jackery-anker-1000wh-docchi
 description: 同じ1,024WhのJackery 1000 New V3とAnker Solix C1000 Gen 2を、AC出力の口数、ソーラー入力、重さ、サイクル寿命の表記、冬の温度範囲、保証の条件で比較。電気毛布や冷蔵庫を使える時間の計算つきで、使い方別にどちらが合うかを整理します。
 date: 2026-12-16
-updated: 2026-12-23
+updated: 2026-12-24
 category: portable-power
 type: comparison
 tags: [Jackery, Anker, ポータブル電源, 1000Wh, 比較]
@@ -250,7 +250,7 @@ A. 積み下ろしが多いなら約0.7kg軽いJackery、走行充電のケー�
 
 ### Q. EcoFlowも気になります。
 
-A. 1,024WhのDELTA 3 Plusは、専用バッテリーで容量を増やせる点と、ソーラー入力の大きさが特徴です。Jackeryとの違いは「[JackeryとEcoFlowはどっちがいい？](/articles/jackery-ecoflow-hikaku-docchi/)」で比べています。
+A. 1,024WhのDELTA 3 Plusは、専用バッテリーで容量を増やせる点と、ソーラー入力の大きさが特徴です。Jackeryとの違いは「[JackeryとEcoFlowはどっちがいい？](/articles/jackery-ecoflow-hikaku-docchi/)」で比べています。Ankerとの違いは「[EcoFlowとAnkerはどっち？](/articles/ecoflow-anker-1000wh-docchi/)」で比べています。
 
 ## まとめ：迷ったら「つなぐ数」と「保証の条件」で決める
 
