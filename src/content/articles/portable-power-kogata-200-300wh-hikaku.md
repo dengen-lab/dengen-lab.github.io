@@ -3,7 +3,7 @@ title: 小型ポータブル電源の比較（200〜300Wh）｜Jackery・EcoFlow
 slug: portable-power-kogata-200-300wh-hikaku
 description: 容量230〜288Whの小型ポータブル電源3機種（Jackery 240 New・EcoFlow RIVER 3・PECRON E300LFP）を、スマホ・ノートPC・照明が何回・何時間使えるかの計算と、1Wh単価・サイクル寿命・保証・重さで比較します。防災で足りる日数も整理します。
 date: 2026-12-03
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: portable-power
 type: comparison
@@ -135,7 +135,7 @@ flow:
 | 重さ | 約3.6kg | 約3.5kg | 約4.8kg |
 | 1kWhあたりの重さ | 約14.1kg | 約15.2kg | 約16.7kg |
 | AC充電 | 1.9時間（緊急モード1時間） | 約1時間 | 最大300W・最短約1.2時間 |
-| ソーラー入力 | 100W×1枚で約3.3時間 | 最大110W・最短約2.6時間 | 公式ページで入力上限を確認できず |
+| ソーラー入力 | 100W×1枚で約3.3時間 | 最大110W・最短約2.6時間 | 入力上限100W（12〜28V） |
 | 保証 | 3年＋2年自動延長（公式サイト・Jackery Japan経由） | 2年（公式の保証表） | 24か月＋登録で6か月延長 |
 
 ※Jackery 240 Newの数値はJackery公式ページとAmazonの商品ページ、EcoFlow RIVER 3は公式ページ・公式の保証表・Amazon商品ページの比較表、PECRON E300LFPは公式ページの記載です。EcoFlow RIVER 3のX-Boostは、電圧を下げて電熱器具などを動かす機能で、すべての家電に使えるわけではありません。
