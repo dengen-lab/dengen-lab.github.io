@@ -64,30 +64,30 @@ products:
       amazon: "B0DB5Y5JZR"
       rakuten: ""
 chart:
-  title: "寿命まで使い切ったときの1kWhあたりの本体コスト（公表サイクル回数から計算、円）"
+  title: "寿命まで使い切ったときの1kWhあたりの本体コスト（残容量80%にそろえた換算、円）"
   rows:
-    - label: "Jackery 1000 New V3（6,000回・70%）"
-      value: 14.7
-      display: "約14.7円"
+    - label: "Jackery 1000 New V3（約4,000回・80%換算）"
+      value: 20.8
+      display: "約20.8円"
       highlight: true
-    - label: "Jackery 2000 New V2（4,000回・70%）"
-      value: 15.8
-      display: "約15.8円"
+    - label: "Jackery 2000 New V2（約2,667回・80%換算）"
+      value: 22.4
+      display: "約22.4円"
       highlight: false
     - label: "EcoFlow DELTA 3 Plus（4,000回・80%以上）"
       value: 22.5
       display: "約22.5円"
       highlight: true
-    - label: "Jackery 240 New（4,000回・70%）"
-      value: 33.9
-      display: "約33.9円"
-      highlight: false
     - label: "EcoFlow RIVER 3（3,000回・80%）"
       value: 37.9
       display: "約37.9円"
       highlight: false
-  caption: "公表されたサイクル回数のまま計算すると、Jackeryの1,000Whと2,000Whクラスの数字が小さく見えます。ただし回数が到達する残容量は、Jackeryが70%、EcoFlowが80%で条件が違います。本文では、残容量をそろえて換算した場合も示しています。"
-  note: "※本体価格÷（容量kWh×公表サイクル回数×平均容量係数）。係数は残容量70%で0.85、80%で0.9（劣化が直線的と仮定した編集部の簡易計算）。価格は2026年12月3日時点のAmazon.co.jpの販売価格で、セール中。EcoFlow DELTA 3 Maxは公式でサイクル寿命を確認できず除外。"
+    - label: "Jackery 240 New（約2,667回・80%換算）"
+      value: 48.0
+      display: "約48.0円"
+      highlight: false
+  caption: "回数が到達する残容量は、Jackeryが70%、EcoFlowが80%で条件が違うため、Jackeryの回数を残容量80%時点に換算してそろえました。そろえると、1,000WhクラスはJackeryとDELTA 3 Plusがほぼ同じ水準で、小型はRIVER 3のほうが低くなります。公表値のままの数字は本文の表にあります。"
+  note: "※本体価格÷（容量kWh×サイクル回数×0.9）。Jackeryの回数は公表の残容量70%の回数×20÷30で80%時点に換算。残容量が同じ速さで減ると仮定した、当サイトの換算です（実測ではありません）。価格は2026年12月3日時点のAmazon.co.jpの販売価格で、セール中。EcoFlow DELTA 3 Maxは公式でサイクル寿命を確認できず除外。"
 quickPicks:
   - label: 毎日のように充放電し、軽さも重視したい
     product: 1
@@ -220,11 +220,11 @@ EcoFlowのDELTA 3 Classic（1,024Wh）も同じ1,000Whクラスで売られて�
 
 | 機種 | 価格（確認時点） | 1Wh単価 | 1サイクル単価 | 1kWhあたり寿命コスト |
 |---|---|---|---|---|
-| Jackery 240 New | ¥29,520 | 約115円 | 約7.4円（約4,000回・70%） | 約33.9円 |
+| Jackery 240 New | ¥29,520 | 約115円 | 約7.4円（約4,000回・70%） | 約48.0円（80%換算） |
 | EcoFlow RIVER 3 | ¥23,560 | 約102円 | 約7.9円（3,000回・80%） | 約37.9円 |
-| Jackery 1000 New V3 | ¥76,860 | 約75円 | 約12.8円（約6,000回・70%） | 約14.7円 |
+| Jackery 1000 New V3 | ¥76,860 | 約75円 | 約12.8円（約6,000回・70%） | 約20.8円（80%換算） |
 | EcoFlow DELTA 3 Plus | ¥83,125 | 約81円 | 約20.8円（4,000回・80%以上） | 約22.5円 |
-| Jackery 2000 New V2 | ¥109,890 | 約54円 | 約27.5円（約4,000回・70%） | 約15.8円 |
+| Jackery 2000 New V2 | ¥109,890 | 約54円 | 約27.5円（約4,000回・70%） | 約22.4円（80%換算） |
 | EcoFlow DELTA 3 Max | ¥109,800 | 約54円 | 計算不可（回数を公式で確認できず） | 計算不可 |
 
 <!-- FIGURE -->
