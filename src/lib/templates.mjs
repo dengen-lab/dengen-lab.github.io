@@ -191,7 +191,7 @@ export function comparisonTable(products, priceCheckedOn = "") {
   <tbody>${rows}</tbody>
 </table>
 </div>
-<p class="table-note">※「編集部スコア」は各メーカーの公開仕様・実売価格・入手性・用途への適合度をもとに、当サイト編集部が5点満点で採点した<strong>相対的な目安</strong>です。第三者機関による測定値ではありません。${priceCheckedOn ? `価格は<strong>${esc(priceCheckedOn)}</strong>時点の Amazon.co.jp の実売価格の目安で、その後変動します。` : "価格は執筆時点の参考目安で、実売価格とは異なる場合があります。"}購入前にリンク先で必ず現在の価格をご確認ください。</p>`;
+<p class="table-note">※「編集部スコア」は各メーカーの公開仕様・実売価格・入手性・用途への適合度をもとに、当サイト編集部が5点満点で採点した<strong>相対的な目安</strong>です。第三者機関による測定値ではありません。価格は、公式の通常価格か、日付を書いた日の販売価格です。${priceCheckedOn ? `日付や「通常」の表示がないものは、<strong>${esc(priceCheckedOn)}</strong>時点の確認です。` : ""}その後変動します。購入前にリンク先で必ず現在の価格をご確認ください。</p>`;
 }
 
 

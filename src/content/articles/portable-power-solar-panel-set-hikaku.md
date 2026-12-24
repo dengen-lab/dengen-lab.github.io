@@ -3,7 +3,7 @@ title: ポータブル電源とソーラーパネルのセットは得？単品�
 slug: portable-power-solar-panel-set-hikaku
 description: ポータブル電源とソーラーパネルのセット5種（Anker Solix C1000 Gen 2＋PS200/PS400 Dual、EcoFlow DELTA 3 Plus＋160W/220W、DELTA 3 Classic＋160W）の価格を、同じ日の単品価格の合計と比べて差額を計算。発電量・保証・重さも整理します。
 date: 2026-12-03
-updated: 2026-12-24
+updated: 2026-12-25
 priceCheckedOn: "2026年12月3日"
 category: solar-panel
 type: comparison
@@ -46,7 +46,7 @@ products:
       amazon: "B0DB5TKW25"
       rakuten: ""
   - name: EcoFlow DELTA 3 Classic ＋ 160W軽量両面ソーラーパネル セット
-    price: "¥77,900前後（確認時点は49%引きの表示あり）"
+    price: "通常¥153,700・セール時は値下げ"
     rating: 3.9
     spec: "電源1,024Wh／定格1,500W／約12.1kg＋パネル160W（約3.8kg）（Amazon商品ページの表記）"
     pros: ["電源とパネルの合計が約15.9kgで、5セットの中で最も軽い", "DELTA 3 Classic本体と160W軽量両面パネルは、公式の保証表でいずれも5年"]
@@ -77,7 +77,7 @@ chart:
       value: 22875
       display: "22,875円"
       highlight: true
-  caption: "5つのセットは、どれも確認時点では単品の合計より安く、差は約8,000〜23,000円（7〜17%）でした。ただし、単品側にも割引表示があり、差は単品のパネルの価格に大きく左右されます。たとえばEcoFlow 220Wのパネル単品が高い分、DELTA 3 Plus＋220Wの差が最も大きく出ています。"
+  caption: "5つのセットは、どれも確認時点では単品の合計より安く、差は約8,000〜23,000円（7〜17%）でした。ただし、単品側にも割引表示があり、差は単品のパネルの価格に大きく左右されます。たとえばEcoFlow 220Wのパネル単品が高い分、DELTA 3 Plus＋220Wの差が最も大きく出ています。値段が変わると差も変わります。公式の発表・お知らせにある通常価格どうし（12/25に確認）では、DELTA 3 Classic＋160Wの差は6,600円（セット¥153,700、単品の合計¥160,300）です。"
   note: "※差額＝（本体の単品価格＋パネルの単品価格）−セット価格。いずれも2026年12月3日時点のAmazon.co.jpの販売価格で、セールの終了や価格改定で変わります。差額の大小は、製品の優劣を示すものではありません。"
 quickPicks:
   - label: 持ち運びやすい軽いパネルで組みたい
