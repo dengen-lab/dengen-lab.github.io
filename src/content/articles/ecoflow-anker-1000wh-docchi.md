@@ -291,7 +291,7 @@ A. 積み下ろしの回数が多いなら、約1.2kg軽いAnkerです。車で�
 
 ### Q. Jackeryとも迷っています。
 
-A. EcoFlowとの違いは「[JackeryとEcoFlowの比較](/articles/jackery-ecoflow-hikaku-docchi/)」、Ankerとの違いは「[JackeryとAnkerの比較](/articles/jackery-anker-1000wh-docchi/)」で説明しています。
+A. EcoFlowとの違いは「[JackeryとEcoFlowの比較](/articles/jackery-ecoflow-hikaku-docchi/)」、Ankerとの違いは「[JackeryとAnkerの比較](/articles/jackery-anker-1000wh-docchi/)」で説明しています。DELTA 3 Plusと、容量が1.5倍のDELTA 3 1500との違いは、[DELTA 3 PlusとDELTA 3 1500はどっち？](/articles/ecoflow-delta-3-plus-vs-3-1500-docchi/)で比べています。
 
 ## まとめ
 
