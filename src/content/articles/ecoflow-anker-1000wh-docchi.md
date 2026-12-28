@@ -3,7 +3,7 @@ title: EcoFlowとAnkerはどっち？DELTA 3 PlusとSolix C1000 Gen 2の違い
 slug: ecoflow-anker-1000wh-docchi
 description: あとから容量を足すならEcoFlow DELTA 3 Plus、1,024Whのまま使うなら約1.2kg軽いAnker Solix C1000 Gen 2。増やす費用、ソーラーの差が出るパネルの大きさ、停電と保管の違いを計算表つきで比べます。
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-28
 priceCheckedOn: "2026年12月3日"
 category: portable-power
 type: comparison
@@ -111,7 +111,7 @@ flow:
 
 - **高さは約4cm違う**：棚や座席の下に入れるなら、低いAnkerのほうが置ける場所は多くなります
 - **USB-Cで大きなノートPCを充電するなら、EcoFlow**：1口で最大140Wまで出せます
-- **X-Boostは、あてにしすぎない**：説明書によると、向いているのは電気毛布や湯沸かし器など熱を出す家電で、精密機器には対応しません。はじめはオフになっていて、コンセントにつないでいる間は使えません
+- **X-Boostは、あてにしすぎない**：定格を超える家電を動かす機能です。使える家電の種類や、使えない状態は、DELTA 3 Plusの取扱説明書で必ず確かめてください。精密機器や、止まると困る機器には頼らないほうが安心です（当サイトの考え）
 
 ## 違い1：容量は増やせる。ただし安くはない
 
@@ -301,4 +301,4 @@ A. EcoFlowとの違いは「[JackeryとEcoFlowの比較](/articles/jackery-ecofl
 - ソーラー入力の差が出るのは、DELTA 3 Plusに合計860Wを超えるパネルをつなぐ場合
 - しまっておくなら、どちらも3か月ごとに手入れする。DELTA 3 Plusは、6か月以上充放電しないと保証の対象外
 
-※仕様は、EcoFlow公式の[商品ページ](https://jp.ecoflow.com/products/delta-3-plus)・[説明書](https://manuals.ecoflow.com/cn/product/delta-3-plus?lang=ja_JP)・[保証ページ](https://jp.ecoflow.com/pages/warranty-policy)と、Anker公式の[商品ページ](https://www.ankerjapan.com/products/a1763)・[延長保証のページ](https://www.ankerjapan.com/pages/extended_warranty)を2026年12月17日に、Ankerの[取扱説明書](https://lp.ankerjapan.com/hubfs/aoos/manual/A1763Manual.pdf)を12月20日に確認しました。使える時間、ソーラーの計算、費用の比較は、記事内の前提にもとづく編集部の試算で、当サイトの測定値ではありません。価格や仕様は変わることがあるため、購入前に公式サイトと商品ページで確認してください。
+※仕様は、EcoFlow公式の[商品ページ](https://jp.ecoflow.com/products/delta-3-plus)・[保証ページ](https://jp.ecoflow.com/pages/warranty-policy)と、Anker公式の[商品ページ](https://www.ankerjapan.com/products/a1763)・[延長保証のページ](https://www.ankerjapan.com/pages/extended_warranty)を2026年12月17日に確認しました。メーカーの取扱説明書は、この記事の出典にしていません。使える時間、ソーラーの計算、費用の比較は、記事内の前提にもとづく編集部の試算で、当サイトの測定値ではありません。価格や仕様は変わることがあるため、購入前に公式サイトと商品ページで確認してください。
