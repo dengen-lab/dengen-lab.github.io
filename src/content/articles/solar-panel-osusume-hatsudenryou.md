@@ -3,7 +3,7 @@ title: ソーラーパネルおすすめ比較｜100W・200Wは1日に何Wh充�
 slug: solar-panel-osusume-hatsudenryou
 description: 折りたたみ式ソーラーパネル6製品を、1日の発電量の目安（出力×日照時間×0.7）と、ポータブル電源のソーラー入力上限・端子（MC4・XT60・DC7909・DC8020）との相性で比較。100W・200Wで満充電まで何日かかるかの早見表つきです。
 date: 2026-12-01
-updated: 2026-12-25
+updated: 2026-12-28
 priceCheckedOn: "2026年12月1日"
 category: solar-panel
 type: comparison
@@ -192,13 +192,17 @@ flow:
 
 | ポータブル電源 | ソーラー入力（メーカー公表） | ソーラー充電時間の公表例 |
 |---|---|---|
-| Jackery 240 New | 公表値は100W×1枚での充電時間のみ確認 | 100W×1枚で3.3時間（「DC8020 - USB-C」アダプター経由） |
+| [Jackery 240 New](https://www.jackery.jp/products/explorer-240-new) | USB-C入力（最大20V・5A）、最大100W。ソーラーパネルは「DC8020 - USB-C」アダプター経由 | 100W×1枚で3.3時間 |
 | Jackery 500 New | 最大200W | 200Wで3.4時間、100Wで6.8時間 |
+| [Jackery 1000 New](https://www.jackery.jp/products/explorer-1000-new) | DC入力16〜60V・10.5A、2ポート合計21A、最大400W | 公式ページで確認 |
 | Jackery 1000 New V3 | DC入力16〜60V・12A、2ポート合計21A、最大400W | 200Wで7.5時間、400Wで3.8時間 |
+| [Jackery 1500 New](https://www.jackery.jp/products/explorer-1500-new) | DC入力16〜60V・12A、2ポート合計21A、最大400W | 公式ページで確認 |
 | EcoFlow DELTA 3 Plus | XT60入力×2（各11〜60V・15A・500W）、合計1,000W | 160W×1枚で約8時間、220W×1枚で約5.8時間 |
 | Anker Solix C1000 Gen 2 | 最大600W | 400Wパネル2枚で最短1.8時間 |
 
-※各メーカーの公式製品ページ・FAQで確認した値です（2026年12月1日時点）。表に書いていない項目は、公式ページで値を確認できなかったものです。
+※各メーカーの公式製品ページ・FAQで確認した値です（2026年12月1日時点。Jackery 240 New・1000 New・1500 New の行は2026年12月28日に確認）。表に書いていない項目は、公式ページで値を確認できなかったものです。
+
+Jackery 240 New は、入力の上限が20Vです。SolarSaga の開放電圧（22V以上）より低いため、Jackery が案内するアダプターを必ず使い、ほかの変換ケーブルや他社のパネルはつながないでください。
 
 ### 端子の種類と組み合わせの考え方
 
